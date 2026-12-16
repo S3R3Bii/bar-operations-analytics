@@ -1,0 +1,5 @@
+{
+  "basis": "Finalized sales for the event business date = 100 on each measure",
+  "net_sales": {"actual": 100.00, "forecast": 101.95},
+  "gross_sales": {"actual": 100.00, "forecast": 103.95}
+}

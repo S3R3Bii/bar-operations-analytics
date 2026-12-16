@@ -1,0 +1,32 @@
+{
+  "history": [
+    {"date": "2024-04-06", "type": "Reception", "guests": 112, "gross": 2440},
+    {"date": "2024-04-20", "type": "Fundraiser", "guests": 90, "gross": 1460},
+    {"date": "2024-05-04", "type": "Reception", "guests": 136, "gross": 3230},
+    {"date": "2024-05-18", "type": "Dinner", "guests": 72, "gross": 1230},
+    {"date": "2024-06-01", "type": "Reception", "guests": 128, "gross": 2780},
+    {"date": "2024-06-15", "type": "Fundraiser", "guests": 106, "gross": 1880},
+    {"date": "2024-06-29", "type": "Reception", "guests": 148, "gross": 3430},
+    {"date": "2024-07-13", "type": "Dinner", "guests": 84, "gross": 1515}
+  ],
+  "plan": {"date": "2024-08-03", "type": "Reception", "guests": 150},
+  "inventory": [
+    {"item": "House lager", "units_per_guest": 0.80, "on_hand": 83, "pack": 24},
+    {"item": "Citrus seltzer", "units_per_guest": 0.32, "on_hand": 48, "pack": 12},
+    {"item": "Sparkling water", "units_per_guest": 0.40, "on_hand": 78, "pack": 12},
+    {"item": "Ginger soda", "units_per_guest": 0.16, "on_hand": null, "pack": 12}
+  ],
+  "menu": [
+    {"category":"Beer", "item":"House lager", "units":920, "price":6, "discount":184, "unit_cost":1.35},
+    {"category":"Beer", "item":"Pale ale", "units":580, "price":7, "discount":145, "unit_cost":2.18},
+    {"category":"Beer", "item":"Amber ale", "units":120, "price":7, "discount":24, "unit_cost":1.45},
+    {"category":"Beer", "item":"Seasonal stout", "units":76, "price":8, "discount":38, "unit_cost":3.15},
+    {"category":"Wine", "item":"House white", "units":410, "price":9, "discount":82, "unit_cost":1.90},
+    {"category":"Wine", "item":"House red", "units":315, "price":10, "discount":126, "unit_cost":2.60},
+    {"category":"Wine", "item":"Sparkling rose", "units":92, "price":11, "discount":46, "unit_cost":null},
+    {"category":"Mixed drinks", "item":"Citrus spritz", "units":730, "price":10, "discount":219, "unit_cost":2.10},
+    {"category":"Mixed drinks", "item":"Ginger highball", "units":495, "price":9, "discount":99, "unit_cost":2.60},
+    {"category":"Mixed drinks", "item":"Garden cooler", "units":140, "price":11, "discount":77, "unit_cost":1.95},
+    {"category":"Mixed drinks", "item":"Spiced punch", "units":85, "price":10, "discount":34, "unit_cost":null}
+  ]
+}
